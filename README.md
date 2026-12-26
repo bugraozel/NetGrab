@@ -4,6 +4,16 @@ NetGrab is a lightweight browser for Android phones and Android TV, built by [Mi
 
 [Product website](https://minidevworks.com/netgrab/) · [Release notes](https://minidevworks.com/releases) · [Support](https://minidevworks.com/support?product=NetGrab&topic=support)
 
+## Join the Google Play closed test
+
+NetGrab is currently available in closed testing, not as a public Play Store release.
+
+1. [Request test access](mailto:minidevcontact@gmail.com?subject=NetGrab%20closed%20test%20access) with the Google account email used on your device. Please do not post your email in a public issue.
+2. Once access is confirmed, [join the test on Google Play](https://play.google.com/apps/testing/com.valegranstudio.netgrab) using the same account, install the app from Google Play and test it.
+3. Please remain enrolled for at least 14 days and share genuine feedback through the support channel.
+
+**Türkçe:** [Test erişimi iste](mailto:minidevcontact@gmail.com?subject=NetGrab%20closed%20test%20access) (Google Play hesabının e-posta adresini özel olarak gönder). Erişim onaylandıktan sonra aynı hesapla [kapalı teste katıl](https://play.google.com/apps/testing/com.valegranstudio.netgrab), uygulamayı Google Play'den yükle ve test et. Lütfen en az 14 gün testte kal. E-posta adresini herkese açık issue olarak paylaşma.
+
 ## Features
 
 - Built-in ad blocking and a lightweight browsing experience.
